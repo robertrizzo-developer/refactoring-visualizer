@@ -8,7 +8,7 @@
 
 /** @type {Record<string, PseudoLine[]>} */
 const SV = {
-  'BookingApiController.java (excerpt)': [
+  'BookingApiController.java': [
     { role: 'other', text: '@Transactional — körs kring hela metoden (tvärgående).' },
     {
       role: 'controller',
@@ -48,21 +48,21 @@ const SV = {
       text: '→ ANNARS: returnera 406 Not Acceptable om fel content-type.',
     },
   ],
-  'Conversion.java (excerpt)': [
+  'Conversion.java': [
     {
       role: 'mapper',
       text:
         'mapBookingRequestToEntity(dto, entity, user, room):\n  → sätt user, room, startTime, endTime på entiteten.',
     },
   ],
-  'BookingController.java (excerpt)': [
+  'BookingController.java': [
     {
       role: 'controller',
       text:
         'NÄR PUT updateBooking(id, request) med roll ADMIN/USER:\n  → returnera OK(bookingService.updateBooking(id, request)).',
     },
   ],
-  'BookingService.java (excerpt)': [
+  'BookingService.java': [
     {
       role: 'service',
       text:
@@ -81,7 +81,7 @@ const SV = {
       text: '→ returnera bookingMapper.toResponse(saved)',
     },
   ],
-  'BookingMapper.java (excerpt)': [
+  'BookingMapper.java': [
     {
       role: 'mapper',
       text:
@@ -92,7 +92,7 @@ const SV = {
 
 /** @type {Record<string, PseudoLine[]>} */
 const EN = {
-  'BookingApiController.java (excerpt)': [
+  'BookingApiController.java': [
     { role: 'other', text: '@Transactional wraps the whole method (cross-cutting).' },
     {
       role: 'controller',
@@ -132,21 +132,21 @@ const EN = {
       text: '→ ELSE: return 406 Not Acceptable if wrong content type.',
     },
   ],
-  'Conversion.java (excerpt)': [
+  'Conversion.java': [
     {
       role: 'mapper',
       text:
         'mapBookingRequestToEntity(dto, entity, user, room):\n  → set user, room, startTime, endTime on the entity.',
     },
   ],
-  'BookingController.java (excerpt)': [
+  'BookingController.java': [
     {
       role: 'controller',
       text:
         'WHEN PUT updateBooking(id, request) with ADMIN/USER role:\n  → return OK(bookingService.updateBooking(id, request)).',
     },
   ],
-  'BookingService.java (excerpt)': [
+  'BookingService.java': [
     {
       role: 'service',
       text:
@@ -165,7 +165,7 @@ const EN = {
       text: '→ return bookingMapper.toResponse(saved)',
     },
   ],
-  'BookingMapper.java (excerpt)': [
+  'BookingMapper.java': [
     {
       role: 'mapper',
       text:
