@@ -46,6 +46,9 @@ export const translations = {
       serviceTooltip: 'Blå — affärslager: regler och dataarbete.',
       mapperTooltip: 'Rosa — mappningslager: omvandlar mellan format.',
       otherTooltip: 'Neutralt — extra (transaktioner, generiska fel).',
+      happyTooltip: 'Grönt — lyckat flöde: förväntad framgång.',
+      badTooltip: 'Rött — felflöde: förväntade felmeddelanden.',
+      edgeTooltip: 'Orange — specialfall: gränsvillkor och ovanliga indata.',
     },
     sections: {
       fileStructure: 'Projektstruktur',
@@ -80,6 +83,34 @@ export const translations = {
     explanation: {
       pseudoHint:
         'Samma filrutor som i kodläget. Läs varje ruta uppifrån — raderna följer koden rad för rad i samma ordning.',
+    },
+    testHighlight: {
+      label: 'Filtrera efter testtyp:',
+      all: 'Alla',
+      ariaGroup: 'Filter för testtyp',
+    },
+    testLayers: {
+      happy: 'Lyckat flöde',
+      bad: 'Felflöde',
+      edge: 'Specialfall',
+      happyPlain: 'Testar att allt fungerar korrekt med giltig indata.',
+      badPlain: 'Testar att systemet hanterar fel korrekt.',
+      edgePlain: 'Testar gränsvärden och ovanliga situationer.',
+      happyTooltip: 'Grönt — lyckat flöde: förväntad framgång.',
+      badTooltip: 'Rött — felflöde: förväntade felmeddelanden.',
+      edgeTooltip: 'Orange — specialfall: gränsvillkor och ovanliga indata.',
+      otherTooltip: 'Neutralt — testinställning och konfiguration.',
+    },
+    testSection: {
+      title: 'Testjämförelse',
+      lead: 'Före omfaktoriseringen fanns bara integrationstester. Efteråt lades enhetstester till utan att ta bort de befintliga testerna.',
+      beforeLabel: 'Före (bara integrationstester)',
+      afterLabel: 'Efter (enhetstester + integrationstester)',
+      hintBefore: 'Hela flödet testas på en gång.',
+      hintAfter: 'Varje lager testas isolerat.',
+      keptBadge: 'Behållen som regressionstest',
+      codeLead: 'Testkod med färgmarkering per testtyp. Välj en typ för att tona ner övrigt.',
+      explanationLead: 'Varje test förklarat med enkelt språk — fokus på beteende, inte implementation.',
     },
     footer: {
       note: 'Robert Rizzo — Javautvecklare',
@@ -129,6 +160,9 @@ export const translations = {
       serviceTooltip: 'Blue — business layer: rules and data work.',
       mapperTooltip: 'Pink — mapping layer: converts between formats.',
       otherTooltip: 'Neutral — extra (transactions, generic errors).',
+      happyTooltip: 'Green — happy path: expected success.',
+      badTooltip: 'Red — bad path: expected error responses.',
+      edgeTooltip: 'Orange — edge case: boundary conditions and unusual input.',
     },
     sections: {
       fileStructure: 'Project structure',
@@ -163,6 +197,34 @@ export const translations = {
     explanation: {
       pseudoHint:
         'Same file boxes as in code mode. Read each box top to bottom — lines follow the code in the same order.',
+    },
+    testHighlight: {
+      label: 'Filter by test type:',
+      all: 'All',
+      ariaGroup: 'Test type filter',
+    },
+    testLayers: {
+      happy: 'Happy path',
+      bad: 'Bad path',
+      edge: 'Edge case',
+      happyPlain: 'Tests that everything works correctly with valid input.',
+      badPlain: 'Tests that the system handles errors correctly.',
+      edgePlain: 'Tests boundary values and unusual situations.',
+      happyTooltip: 'Green — happy path: expected success.',
+      badTooltip: 'Red — bad path: expected error responses.',
+      edgeTooltip: 'Orange — edge case: boundary conditions and unusual input.',
+      otherTooltip: 'Neutral — test setup and configuration.',
+    },
+    testSection: {
+      title: 'Test comparison',
+      lead: 'Before refactoring, only integration tests existed. Afterwards, unit tests were added without removing the existing tests.',
+      beforeLabel: 'Before (integration tests only)',
+      afterLabel: 'After (unit tests + integration tests)',
+      hintBefore: 'The entire flow is tested at once.',
+      hintAfter: 'Each layer is tested in isolation.',
+      keptBadge: 'Kept as regression test',
+      codeLead: 'Test code color-coded by test type. Select a type to dim the rest.',
+      explanationLead: 'Each test explained in plain language — focus on behavior, not implementation.',
     },
     footer: {
       note: 'Robert Rizzo — Java Developer',

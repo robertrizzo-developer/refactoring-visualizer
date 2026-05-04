@@ -20,7 +20,7 @@ export const beforeExample = {
   subtitle: 'One class does many jobs at once.',
   files: [
     {
-      file: 'BookingApiController.java (excerpt)',
+      file: 'BookingApiController.java',
       segments: [
         {
           role: 'other',
@@ -108,7 +108,7 @@ public ResponseEntity<BookingResponse> updateBooking(@PathVariable Long id,
       ],
     },
     {
-      file: 'Conversion.java (excerpt)',
+      file: 'Conversion.java',
       display: 'secondary',
       segments: [
         {
@@ -134,7 +134,7 @@ export const afterExample = {
   subtitle: 'Each file has one main job.',
   files: [
     {
-      file: 'BookingController.java (excerpt)',
+      file: 'BookingController.java',
       segments: [
         {
           role: 'controller',
@@ -151,7 +151,7 @@ public ResponseEntity<BookingResponse> updateBooking(
       ],
     },
     {
-      file: 'BookingService.java (excerpt)',
+      file: 'BookingService.java',
       segments: [
         {
           role: 'service',
@@ -195,7 +195,7 @@ public BookingResponse updateBooking(Long id, BookingRequest request) {
       ],
     },
     {
-      file: 'BookingMapper.java (excerpt)',
+      file: 'BookingMapper.java',
       segments: [
         {
           role: 'mapper',

@@ -1,10 +1,10 @@
 /**
- * Pseudocode lines per file — same order as segments in codeExamples.js.
+ * Pseudocode lines per file — same order as segments in codeExamples.js / testExamples.js.
  * `role` matches highlight layers (null/other = no chip color).
  * Keys must match `file` strings on CodeExample.files exactly.
  */
 
-/** @typedef {{ role: 'controller'|'service'|'mapper'|'other'|null, text: string }} PseudoLine */
+/** @typedef {{ role: string|null, text: string }} PseudoLine */
 
 /** @type {Record<string, PseudoLine[]>} */
 const SV = {
@@ -86,6 +86,50 @@ const SV = {
       role: 'mapper',
       text:
         'mapRequestToEntity(request, entity, user, room):\n  → kopiera tider, user och room från begäran till entiteten.',
+    },
+  ],
+  'BookingApiControllerIntegrationTest.java': [
+    {
+      role: 'other',
+      text: 'Integrationstestklass: använder en hel Spring-kontext och en riktig databas. Allt testas genom HTTP-anrop.',
+    },
+    {
+      role: 'happy',
+      text: 'När en giltig bokningsuppdatering skickas uppdaterar systemet bokningen och returnerar 200 OK med den uppdaterade datan.',
+    },
+    {
+      role: 'bad',
+      text: 'När en uppdatering görs för en bokning som inte finns returnerar systemet 404 Not Found.',
+    },
+    {
+      role: 'edge',
+      text: 'När starttiden är samma som sluttiden avvisar systemet begäran och returnerar 400 Bad Request.',
+    },
+    {
+      role: 'other',
+      text: 'Alla tester kräver att hela applikationen startar — långsamt och svårt att isolera fel.',
+    },
+  ],
+  'BookingServiceTest.java': [
+    {
+      role: 'other',
+      text: 'Enhetstest: använder mockar (fejkade beroenden) för att testa servicen isolerat utan databas eller Spring-kontext.',
+    },
+    {
+      role: 'happy',
+      text: 'När updateBooking anropas med giltiga värden returnerar servicen ett svar. Mockar verifierar att mapper och repository anropades korrekt.',
+    },
+    {
+      role: 'bad',
+      text: 'När bokningen inte finns kastar servicen ett ResourceNotFoundException. Inget sparas.',
+    },
+    {
+      role: 'edge',
+      text: 'När starttiden är samma som sluttiden kastar servicen ett IllegalArgumentException innan något sparas.',
+    },
+    {
+      role: 'other',
+      text: 'Varje test verifierar ett enda beteende — snabb feedback och felet pekar direkt på rätt lager.',
     },
   ],
 }
@@ -172,11 +216,55 @@ const EN = {
         'mapRequestToEntity(request, entity, user, room):\n  → copy times, user, room from request onto entity.',
     },
   ],
+  'BookingApiControllerIntegrationTest.java': [
+    {
+      role: 'other',
+      text: 'Integration test class: uses a full Spring context and a real database. Everything is tested through HTTP calls.',
+    },
+    {
+      role: 'happy',
+      text: 'When a valid booking update request is sent, the system updates the booking and returns 200 OK with the updated data.',
+    },
+    {
+      role: 'bad',
+      text: 'When an update is attempted for a booking that does not exist, the system returns 404 Not Found.',
+    },
+    {
+      role: 'edge',
+      text: 'When the start time equals the end time, the system rejects the request and returns 400 Bad Request.',
+    },
+    {
+      role: 'other',
+      text: 'All tests require the full application to start — slow and hard to isolate failures.',
+    },
+  ],
+  'BookingServiceTest.java': [
+    {
+      role: 'other',
+      text: 'Unit test class: uses mocks (fake dependencies) to test the service in isolation without a database or Spring context.',
+    },
+    {
+      role: 'happy',
+      text: 'When updateBooking is called with valid values, the service returns a response. Mocks verify the mapper and repository were called correctly.',
+    },
+    {
+      role: 'bad',
+      text: 'When the booking does not exist, the service throws a ResourceNotFoundException. Nothing is saved.',
+    },
+    {
+      role: 'edge',
+      text: 'When the start time equals the end time, the service throws an IllegalArgumentException before anything is saved.',
+    },
+    {
+      role: 'other',
+      text: 'Each test verifies one single behavior — fast feedback and failures point directly to the broken layer.',
+    },
+  ],
 }
 
 /**
  * @param {'sv'|'en'} lang
- * @param {string} fileName — must match `CodeFile.file` in codeExamples
+ * @param {string} fileName — must match `CodeFile.file` in codeExamples or testExamples
  * @returns {PseudoLine[]}
  */
 export function getPseudocodeLines(lang, fileName) {

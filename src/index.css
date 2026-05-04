@@ -26,6 +26,11 @@
   --c-mapper: #e41e77;
   --c-neutral: #94a3b8;
 
+  /* Test-type palette — intentionally different hues/saturation from layer colors */
+  --c-test-happy: #16a34a;
+  --c-test-bad: #dc2626;
+  --c-test-edge: #d97706;
+
   font-family: var(--sans);
   line-height: 1.55;
   color: var(--text);

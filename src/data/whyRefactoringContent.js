@@ -56,7 +56,7 @@ export const whyRefactoringByLang = {
     lead:
       'Omfaktorisering handlar om att göra komplex kod till enkla, begripliga byggstenar.',
     flowBefore: 'Ett stort block',
-    flowAfter: 'Mindre tydliga block',
+    flowAfter: 'Mindre block som är tydliga',
     blocks: [
       {
         title: 'Problemet',

@@ -808,6 +808,55 @@
   box-shadow: 0 0 0 2px color-mix(in srgb, var(--c-neutral) 50%, transparent);
 }
 
+/* ——— Test-type segments (happy / bad / edge) ——— */
+.segment--happy {
+  background: color-mix(in srgb, var(--c-test-happy) 22%, transparent);
+}
+
+.segment--bad {
+  background: color-mix(in srgb, var(--c-test-bad) 22%, transparent);
+}
+
+.segment--edge {
+  background: color-mix(in srgb, var(--c-test-edge) 22%, transparent);
+}
+
+.segment--happy:not(.segment--dimmed):hover {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--c-test-happy) 45%, transparent);
+}
+
+.segment--bad:not(.segment--dimmed):hover {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--c-test-bad) 45%, transparent);
+}
+
+.segment--edge:not(.segment--dimmed):hover {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--c-test-edge) 45%, transparent);
+}
+
+/* Test highlight strip chips */
+.highlight-strip__chip--happy.highlight-strip__chip--on {
+  border-bottom-color: var(--c-test-happy);
+}
+
+.highlight-strip__chip--bad.highlight-strip__chip--on {
+  border-bottom-color: var(--c-test-bad);
+}
+
+.highlight-strip__chip--edge.highlight-strip__chip--on {
+  border-bottom-color: var(--c-test-edge);
+}
+
+/* Test highlight strip dots */
+.highlight-strip__dot[data-role='happy'] {
+  background: var(--c-test-happy);
+}
+.highlight-strip__dot[data-role='bad'] {
+  background: var(--c-test-bad);
+}
+.highlight-strip__dot[data-role='edge'] {
+  background: var(--c-test-edge);
+}
+
 /* ——— Why refactoring (single scannable card, neutral palette only) ——— */
 .why-refactoring {
   margin: 0;

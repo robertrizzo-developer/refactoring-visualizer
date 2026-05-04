@@ -5,6 +5,7 @@ import { FileTree } from './components/FileTree'
 import { HighlightStrip } from './components/HighlightStrip'
 import { LanguageSwitcher } from './components/LanguageSwitcher'
 import { ViewModeToggle } from './components/ViewModeToggle'
+import { TestComparison } from './components/TestComparison'
 import { WhyRefactoring } from './components/WhyRefactoring'
 import { useI18n } from './i18n/useI18n'
 import './App.css'
@@ -131,6 +132,8 @@ export default function App() {
       </section>
 
 
+
+      <TestComparison />
 
       <WhyRefactoring />
 
